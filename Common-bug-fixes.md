@@ -5,6 +5,7 @@ _**Tested on Linux, got these errors, heres the fix.**_
 If your console pops up with the following errors, follow my easy steps to fix it:
 
 `[ERROR] gamemodes/liquidrp/gamemode/sv_gamemode_functions.lua:725: attempt to index field 'Access' (a nil value)`
+
 `1. Call - gamemodes/liquidrp/gamemode/sv_gamemode_functions.lua:725`
 `2. PlayerSpawn - gamemodes/base/gamemode/player.lua:274`
 `3. PlayerSpawn - gamemodes/sandbox/gamemode/init.lua:41`
