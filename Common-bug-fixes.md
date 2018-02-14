@@ -4,6 +4,8 @@ _**Tested on Linux, got these errors, heres the fix.**_
 
 If your console pops up with the following errors, follow my easy steps to fix it:
 
+***
+
 `[ERROR] gamemodes/liquidrp/gamemode/sv_gamemode_functions.lua:725: attempt to index field 'Access' (a nil value)`
 
 `1. Call - gamemodes/liquidrp/gamemode/sv_gamemode_functions.lua:725`
@@ -15,6 +17,8 @@ If your console pops up with the following errors, follow my easy steps to fix i
 `4. unknown - gamemodes/liquidrp/gamemode/sv_gamemode_functions.lua:617`
 
 
+***
+
 
 `[ERROR] gamemodes/liquidrp/gamemode/showteamtabs.lua:810: bad argument #1 to 'pairs' (table expected, got nil)`
 
@@ -23,6 +27,8 @@ If your console pops up with the following errors, follow my easy steps to fix i
 `2. unknown - gamemodes/liquidrp/gamemode/showteamtabs.lua:810`
 
 
+***
+
 
 `[ERROR] gamemodes/liquidrp/gamemode/fadmin_darkrp.lua:283: attempt to index field 'Access' (a nil value)`
 
@@ -30,6 +36,8 @@ If your console pops up with the following errors, follow my easy steps to fix i
 
 `2. unknown - lua/includes/modules/hook.lua:84`
 
+
+***
 
 
 
