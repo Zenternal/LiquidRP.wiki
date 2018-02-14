@@ -4,7 +4,7 @@
 **I want to add/change/remove printer upgrades, items, weapons, plants, mining rocks, skills, NPCs, stores, craft recipes, and/or admin controls. What file do I edit?**
 * gamemode/liquiddrp/sh_liquiddrp.lua
 
-** I started up the game in Single player, but a ton of things are broken and not working!**
+**I started up the game in Single player, but a ton of things are broken and not working!**
 * This gamemode was not designed to work in single player. If you would like to test this gamemode out yourself, please start a listen server instead. The Installation article provides some detail on this.
 
 **I put a SWEP addon into my server but it doesn't show up in the Q menu.**
