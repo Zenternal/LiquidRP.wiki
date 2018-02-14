@@ -1,4 +1,4 @@
-**I'm getting a buttload of errors! And my F4 menu is broken!**
+# I'm getting a buttload of errors! And my F4 menu is broken!
 
 _**Tested on Linux, got these errors, heres the fix.**_
 
